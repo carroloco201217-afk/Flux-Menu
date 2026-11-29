@@ -41,6 +41,7 @@ jobs:
               continue
             fi
             echo "=== $NOMBRE: usando $ZIP ==="
+            mkdir -p "fuente/$NOMBRE"
             unzip -q "$ZIP" -d "fuente/$NOMBRE"
             PROJ=$(dirname "$(find "fuente/$NOMBRE" -name pom.xml | head -n 1)")
 
